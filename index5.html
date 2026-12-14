@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration - Al-Quwiyyah Coding School</title>
+
+    <style>
+        body {
+            background-color: #080c18;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: red;
+        }
+
+        div {
+            color: red;
+            border: 2px solid red;
+            border-radius: 14px;
+            margin: 20px auto;
+            background-color: aqua;
+            max-width: 600px;
+            padding: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 7px;
+            box-sizing: border-box;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 90px;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: darkred;
+        }
+
+        
+        
+
+        
+    </style>
+</head>
+
+<body>
+ 
+    <div>
+        <h1>REGISTRATION</h1>
+
+        <h2>Applicant's Information</h2>
+
+        <form>
+
+            <label>Applicant's Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Date of Birth</label>
+            <input type="date" required>
+
+            <label>Gender</label>
+            <select required>
+                <option value="">Select your gender</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number" required>
+
+            <label>WhatsApp Number</label>
+            <input type="tel" placeholder="Enter your WhatsApp number">
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email address">
+
+            <label>Home Address</label>
+            <textarea placeholder="Enter your home address" required></textarea>
+
+            <h2>Parent or Guardian Information</h2>
+
+            <label>Parent/Guardian Name</label>
+            <input type="text" placeholder="Enter parent or guardian name">
+
+            <label>Parent/Guardian Phone Number</label>
+            <input type="tel" placeholder="Enter parent or guardian phone number">
+
+            <h2>Educational Information</h2>
+
+            <label>School Name</label>
+            <input type="text" placeholder="Enter your school name">
+
+            <label>Class or Educational Level</label>
+            <select>
+                <option value="">Select your level</option>
+                <option>Primary School</option>
+                <option>JSS 1</option>
+                <option>JSS 2</option>
+                <option>JSS 3</option>
+                <option>SS 1</option>
+                <option>SS 2</option>
+                <option>SS 3</option>
+                <option>Graduate</option>
+                <option>Other</option>
+            </select>
+
+            <h2>Course Information</h2>
+
+            <label>Which Course Do You Want to Learn?</label>
+            <select required>
+                <option value="">Select a course</option>
+                <option>HTML and CSS</option>
+                <option>JavaScript</option>
+                <option>Python Programming</option>
+                <option>Web Development</option>
+                <option>Graphic Design</option>
+                <option>Computer Literacy</option>
+                <option>Scratch Programming</option>
+                <option>Artificial Intelligence</option>
+            </select>
+
+            <label>Do You Have Previous Coding Experience?</label>
+            <select>
+                <option value="">Select an answer</option>
+                <option>Yes</option>
+                <option>No</option>
+                <option>A Little</option>
+            </select>
+
+            <label>Preferred Learning Method</label>
+            <select>
+                <option value="">Choose learning method</option>
+                <option>Physical Classes</option>
+                <option>Online Classes</option>
+            </select>
+
+            <label>Why Do You Want to Learn Coding?</label>
+            <textarea placeholder="Tell us why you want to learn coding"></textarea>
+
+            <button type="submit">SUBMIT REGISTRATION</button>
+
+        </form>
+
+
+    </div>
+
+     
+
+</body>
+</html>

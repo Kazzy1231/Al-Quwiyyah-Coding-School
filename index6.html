@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #080c18;
+            color: #f8fafc;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .login-card {
+            color: #0f172a;
+            border: 2px solid #38bdf8;
+            border-radius: 14px;
+            margin: 120px auto 40px;
+            background-color: #e0f2fe;
+            padding: 28px;
+            max-width: 500px;
+            min-height: 300px;
+        }
+
+        h1 {
+            font-size: 28px;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        label {
+            font-size: 18px;
+            font-weight: bold;
+            display: block;
+            margin-top: 18px;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            font-size: 16px;
+            padding: 10px 12px;
+            width: 100%;
+            border: 1px solid #64748b;
+            border-radius: 8px;
+            margin-top: 8px;
+            background-color: #ffffff;
+            color: #0f172a;
+        }
+
+        button[type="submit"] {
+            margin-top: 24px;
+            width: 100%;
+            padding: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            background-color: #0284c7;
+            color: #ffffff;
+            cursor: pointer;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #0369a1;
+        }
+
+        @media screen and (max-width: 600px) {
+            .login-card {
+                margin: 80px 15px 30px;
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+        }
+
+        #eat {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: 99999;
+            background-color: #070b16;
+            color: #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            transition: opacity 0.5s ease;
+        }
+
+        #eat h2 {
+            color: #00bfff;
+            text-shadow: 0 0 10px #00bfff;
+            margin-bottom: 8px;
+        }
+
+        #eat p {
+            margin: 6px 0;
+            letter-spacing: 0.5px;
+        }
+
+        .loader {
+            width: 280px;
+            max-width: 90%;
+            height: 12px;
+            background-color: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-top: 20px;
+            margin-bottom: 14px;
+        }
+
+        .progress {
+            display: block;
+            width: 0%;
+            height: 100%;
+            background-color: #ef4444;
+            border-radius: 20px;
+            animation: loading 4s linear forwards;
+        }
+
+        @keyframes loading {
+            0% {
+                width: 0%;
+            }
+
+            100% {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="eat">
+        <h2>AL-QUWIYYAH CODING SCHOOL</h2>
+        <p>Student Login</p>
+        <div class="loader">
+            <div class="progress"></div>
+        </div>
+        <p>PLEASE WAIT... LOADING</p>
+    </div>
+
+    <div class="login-card">
+        <h1>WELCOME TO STUDENT LOGIN</h1>
+
+        <form id="loginForm">
+            <label for="studentName">Student Name</label>
+            <input id="studentName" name="studentName" placeholder="Input your name here" type="text" required>
+
+            <label for="studentPassword">Student Password</label>
+            <input id="studentPassword" name="studentPassword" placeholder="Input your password" type="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+    <script>
+        const eat = document.getElementById("eat");
+
+        setTimeout(function () {
+            eat.style.opacity = "0";
+
+            setTimeout(function () {
+                eat.remove();
+            }, 500);
+        }, 4000);
+
+        const loginForm = document.getElementById("loginForm");
+        loginForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            const name = document.getElementById("studentName").value.trim();
+            alert("Welcome back, " + name +  "!");
+        });
+    </script>
+</body>
+</html>

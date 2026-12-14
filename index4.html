@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Al-Quwiyyah Coding School</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #070b16;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #00bfff;
+            text-shadow: 0 0 10px #00bfff;
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #00bfff;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: aqua;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        a {
+            color: aqua;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #00bfff;
+        }
+
+        
+        #eat {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: 99999;
+            background-color: #070b16;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            transition: opacity 0.5s ease;
+        }
+
+        #eat h2 {
+            color: #00bfff;
+            text-shadow: 0 0 10px #00bfff;
+        }
+
+        .loader {
+            width: 280px;
+            height: 12px;
+            background-color: white;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-top: 25px;
+        }
+
+        .progress {
+            display: block;
+            width: 0%;
+            height: 100%;
+            background-color: red;
+            border-radius: 20px;
+            animation: loading 4s linear forwards;
+        }
+
+        @keyframes loading {
+            0% {
+                width: 0%;
+            }
+
+            100% {
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            h1 {
+                font-size: 26px;
+            }
+
+            h2 {
+                font-size: 21px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+
+            .loader {
+                width: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="eat">
+        <h2>AL-QUWIYYAH CODING SCHOOL</h2>
+        <p> Contact</p>
+        <div class="loader">
+            <div class="progress"></div>
+        </div>
+        <p>PLEASE WAIT... LOADING</p>
+    </div>
+
+    <!-- Contact Us content -->
+    <h1>CONTACT US</h1>
+
+  
+    <p>Contact us on WhatsApp and call through:</p>
+
+    <p>
+        Phone Number 1:
+        <a href="tel:07084381298">07084381298</a>
+    </p>
+
+    <p>
+        Phone Number 2:
+        <a href="tel:08080639643">08080639643</a>
+    </p>
+
+    <h2>Email Address</h2>
+
+    <p>
+        <a href="mailto:oyebanjokowiyat731@gmail.com">
+            oyebanjokowiyat731@gmail.com
+        </a>
+    </p>
+
+    <h2>Our Address</h2>
+
+    <p>56, Freeman Street, Lagos Island, Lagos.</p>
+
+    <h2>Thank You</h2>
+
+    <p>
+        Thank you for choosing Al-Quwiyyah Coding School.
+        We look forward to hearing from you.
+    </p>
+
+    <script>
+        const eat = document.getElementById("eat");
+
+        setTimeout(function () {
+            eat.style.opacity = "0";
+
+            setTimeout(function () {
+                eat.remove();
+            }, 500);
+
+        }, 4000);
+    </script>
+
+</body>
+</html>

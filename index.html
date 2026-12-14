@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Al-Quwiyyah Coding School</title>
+
+<style>
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #080c18;
+        margin: 0;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+    header {
+        box-shadow: 10px 10px 10px rgb(192, 99, 99);
+        border: 1px solid white;
+        border-radius: 4px;
+        min-height: 70px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 20px;
+        padding: 10px;
+    }
+
+   
+
+    button {
+        background-color: blue;
+        color: white;
+        border: 1px solid #007bff;
+        border-radius: 5px;
+        padding: 12px 15px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: translateY(-5px);
+        box-shadow: 6px 6px 10px #007bff;
+        background-color: #0056b3;
+    }
+
+    header form {
+        margin: 0;
+    }
+
+  
+
+    div {
+        text-align: center;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    #bro {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin: 25px;
+    }
+
+    #man {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin: 25px;
+    }
+
+    video, img {
+        width: 50%;
+        margin: 0;
+        border-radius: 10px;
+    }
+
+    hr {
+        color: white;
+        margin: 20px 40px;
+    }
+
+ 
+
+    #eat {
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100vh;
+
+        z-index: 99999;
+
+        background-color: #070b16;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
+
+        transition: opacity 0.5s ease;
+    }
+
+    #eat h1 {
+        color: white;
+        font-size: 30px;
+        text-shadow: 2px 2px 8px blue;
+    }
+
+    #eat p {
+        color: white;
+        font-size: 16px;
+    }
+
+  
+    .loader {
+        width: 280px;
+        height: 12px;
+
+        background-color: white;
+
+        border-radius: 20px;
+        overflow: hidden;
+
+        margin-top: 25px;
+    }
+
+  
+    .progress {
+        display: block;
+
+        width: 0%;
+        height: 100%;
+
+        background-color: red;
+
+        border-radius: 20px;
+
+        animation: loading 4s linear forwards;
+    }
+
+    /* LOADING ANIMATION */
+
+    @keyframes loading {
+
+        0% {
+            width: 0%;
+        }
+
+        100% {
+            width: 100%;
+        }
+
+    }
+
+    @media(max-width: 600px) {
+
+        header {
+            flex-direction: column;
+            height: auto;
+        }
+
+        #bro, #man {
+            flex-direction: column;
+            margin: 15px;
+        }
+
+        video, img {
+            width: 100%;
+        }
+
+        #eat h1 {
+            font-size: 22px;
+        }
+
+    }
+
+</style>
+
+</head>
+
+<body id="the-main">
+
+    <!-- LOADING SCREEN -->
+
+    <div id="eat">
+
+        <h1>AL-QUWIYYAH CODING SCHOOL</h1>
+
+        <p>
+            Address: 56, Freeman Street, Lagos Island, Lagos
+        </p>
+
+        <p>
+            Motto: In God We Trust
+        </p>
+
+        <!-- LOADING BAR -->
+
+        <div class="loader">
+
+            <div class="progress"></div>
+
+        </div>
+
+        <p>PLEASE WAIT... LOADING</p>
+
+    </div>
+
+
+    <!-- NAVIGATION BAR -->
+    <header>
+
+        <form action="index2.html">
+            <button id="Aboutus">About Us</button>
+        </form>
+
+        <form action="index4.html">
+            <button id="Contact-Us">Contact Us</button>
+        </form>
+
+        <form action="index5.html">
+            <button id="Registration">Registration</button>
+        </form>
+
+        <form action="index6.html">
+            <button id="StudentLogin">Student Login</button>
+        </form>
+
+        <form action="feepayment.html">
+            <button id="Feepayment">Fee Payment</button>
+        </form>
+
+        <form action="index3.html">
+            <button id="Rules">Rules & Regulations</button>
+        </form>
+
+    </header>
+
+
+    <div id="bro">
+
+        <video autoplay muted loop playsinline controls width="50%">
+
+            <source
+                src="raphael-video-video-item-0.mp4"
+                type="video/mp4">
+
+            
+
+        </video>
+
+        <img src="student.png" alt="Al-Quwiyyah coding students">
+
+    </div>
+
+
+  
+
+    <div id="man">
+
+        <img src="zeverybody.png" alt="Al-Quwiyyah students">
+
+        <img src="student3.png" alt="Coding students">
+
+    </div>
+
+
+
+    <script>
+
+        const eat = document.getElementById("eat");
+
+        setTimeout(function() {
+
+            eat.style.opacity = "0";
+
+            setTimeout(function() {
+
+                eat.remove();
+
+            }, 500);
+
+        }, 4000);
+
+    </script>
+
+</body>
+
+</html>
